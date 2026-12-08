@@ -1,0 +1,5 @@
+x*x+x=12
+imag*imag+1=0
+irr*irr=2
+free*other=1
+fifth*fifth*fifth*fifth*fifth-fifth+1=0
